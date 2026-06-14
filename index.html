@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="PIZZAKOPR Kopřivnice – pizza, denní menu, rozvoz jídel a catering. Volejte +420 737 056 950." />
+  <meta name="keywords" content="pizza Kopřivnice, rozvoz jídel Kopřivnice, catering Kopřivnice, denní menu Kopřivnice, PIZZAKOPR" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0D0D0D" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:title" content="PIZZAKOPR – Pizza, Denní menu, Rozvoz, Catering | Kopřivnice" />
+  <meta property="og:description" content="Chutná pizza, poctivá hotová jídla a catering pro oslavy, svatby i firemní akce v Kopřivnici." />
+  <meta property="og:url" content="https://www.pizzakopr.cz" />
+  <meta property="og:image" content="https://www.pizzakopr.cz/og-image.jpg" />
+  <meta property="og:locale" content="cs_CZ" />
+  <meta property="og:site_name" content="PIZZAKOPR" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PIZZAKOPR Kopřivnice" />
+  <meta name="twitter:description" content="Pizza, denní menu, rozvoz a catering v Kopřivnici." />
+
+  <title>PIZZAKOPR – Pizza, Denní menu, Catering | Kopřivnice</title>
+  <link rel="canonical" href="https://www.pizzakopr.cz" />
+
+  <!-- Schema.org Restaurant -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "PIZZAKOPR",
+    "image": "https://www.pizzakopr.cz/og-image.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "I. Šustaly 31",
+      "addressLocality": "Kopřivnice",
+      "postalCode": "742 21",
+      "addressCountry": "CZ"
+    },
+    "telephone": "+420737056950",
+    "email": "pizzakopr@seznam.cz",
+    "url": "https://www.pizzakopr.cz",
+    "servesCuisine": ["Pizza", "Czech cuisine", "Catering"],
+    "priceRange": "$$",
+    "hasMenu": "https://www.pizzakopr.cz/#menu",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+        "opens": "10:00",
+        "closes": "21:00"
+      }
+    ],
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 49.5987,
+      "longitude": 18.1472
+    }
+  }
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Hlavní navigace">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="PIZZAKOPR – zpět na začátek">PIZZAKOPR</a>
+      <ul class="nav__links" role="list">
+        <li><a href="#about">O nás</a></li>
+        <li><a href="#services">Nabídka</a></li>
+        <li><a href="#catering">Catering</a></li>
+        <li><a href="#gallery">Galerie</a></li>
+        <li><a href="#contact">Kontakt</a></li>
+      </ul>
+      <a href="tel:+420737056950" class="nav__cta" aria-label="Zavolat na +420 737 056 950">
+        <span class="nav__cta-icon" aria-hidden="true">&#9990;</span>
+        Zavolat
+      </a>
+      <button class="nav__burger" id="burger" aria-label="Otevřít menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav__mobile" id="mobile-menu" role="dialog" aria-label="Mobilní menu" hidden>
+      <ul role="list">
+        <li><a href="#about">O nás</a></li>
+        <li><a href="#services">Nabídka</a></li>
+        <li><a href="#catering">Catering</a></li>
+        <li><a href="#gallery">Galerie</a></li>
+        <li><a href="#contact">Kontakt</a></li>
+      </ul>
+      <a href="tel:+420737056950" class="btn btn--gold btn--full">
+        &#9990; +420 737 056 950
+      </a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="hero__bg" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1600&auto=format&fit=crop&q=80"
+          alt=""
+          class="hero__img"
+          fetchpriority="high"
+          decoding="async"
+        />
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="hero__content reveal">
+        <span class="hero__eyebrow">Kopřivnice</span>
+        <h1 id="hero-heading" class="hero__title">PIZZAKOPR</h1>
+        <p class="hero__sub">Pizza, denní menu, rozvoz jídel a catering v Kopřivnici.</p>
+        <p class="hero__text">Připravujeme chutnou pizzu, poctivá hotová jídla a zajišťujeme catering pro oslavy, svatby i firemní akce.</p>
+        <div class="hero__actions">
+          <a href="tel:+420737056950" class="btn btn--gold btn--lg pulse-ring" aria-label="Zavolat a objednat na čísle +420 737 056 950">
+            <span aria-hidden="true">&#9990;</span> Zavolat nyní
+          </a>
+          <a href="#services" class="btn btn--outline btn--lg">Prohlédnout nabídku</a>
+        </div>
+        <div class="hero__phone-label" aria-label="Objednat na telefonu">
+          Objednat na telefonu
+          <a href="tel:+420737056950" class="hero__phone-num">+420 737 056 950</a>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span class="hero__scroll-line"></span>
+        <span class="hero__scroll-text">Scroll</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__img-wrap reveal">
+            <img
+              src="https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?w=800&auto=format&fit=crop&q=80"
+              alt="Čerstvě připravená pizza v PIZZAKOPR"
+              class="about__img"
+              loading="lazy"
+              decoding="async"
+            />
+            <div class="about__badge reveal-scale">
+              <span class="about__badge-num">100%</span>
+              <span class="about__badge-text">Čerstvé<br/>suroviny</span>
+            </div>
+          </div>
+          <div class="about__body reveal">
+            <span class="eyebrow">O nás</span>
+            <h2 id="about-heading" class="section__title">Poctivé jídlo<br/>a spokojení zákazníci</h2>
+            <p class="about__text">V PIZZAKOPR věříme, že kvalitní jídlo začíná u kvalitních surovin. Každý den připravujeme pizzu, hotová jídla a speciality s důrazem na čerstvost, chuť a poctivou domácí přípravu.</p>
+            <p class="about__text">Naším cílem je nabídnout zákazníkům skvělé jídlo za rozumnou cenu a profesionální servis při každé objednávce.</p>
+            <a href="tel:+420737056950" class="btn btn--gold" aria-label="Zavolat a objednat jídlo">&#9990; Objednat jídlo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">Co nabízíme</span>
+          <h2 id="services-heading" class="section__title">Vše pod jednou střechou</h2>
+        </div>
+        <ul class="services__grid" role="list">
+          <li class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">&#127829;</div>
+            <h3 class="service-card__title">Pizza</h3>
+            <p class="service-card__text">Široký výběr oblíbených pizz připravovaných z kvalitních surovin.</p>
+          </li>
+          <li class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">&#127859;</div>
+            <h3 class="service-card__title">Denní menu</h3>
+            <p class="service-card__text">Poctivá domácí jídla připravovaná každý den.</p>
+          </li>
+          <li class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">&#128663;</div>
+            <h3 class="service-card__title">Rozvoz jídel</h3>
+            <p class="service-card__text">Rychlý a spolehlivý rozvoz po Kopřivnici a okolí.</p>
+          </li>
+          <li class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">&#127860;</div>
+            <h3 class="service-card__title">Catering</h3>
+            <p class="service-card__text">Kompletní cateringové služby pro soukromé i firemní akce.</p>
+          </li>
+          <li class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">&#127881;</div>
+            <h3 class="service-card__title">Narozeninové oslavy</h3>
+            <p class="service-card__text">Občerstvení a rauty pro malé i velké oslavy.</p>
+          </li>
+          <li class="service-card reveal">
+            <div class="service-card__icon" aria-hidden="true">&#128141;</div>
+            <h3 class="service-card__title">Svatby a firemní akce</h3>
+            <p class="service-card__text">Individuální nabídka podle počtu hostů a požadavků klienta.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CATERING BANNER -->
+    <section class="catering section" id="catering" aria-labelledby="catering-heading">
+      <div class="catering__bg" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1555244162-803834f70033?w=1400&auto=format&fit=crop&q=80"
+          alt=""
+          loading="lazy"
+          decoding="async"
+        />
+        <div class="catering__overlay"></div>
+      </div>
+      <div class="container catering__inner">
+        <div class="catering__body reveal">
+          <span class="eyebrow eyebrow--light">Catering</span>
+          <h2 id="catering-heading" class="section__title section__title--light">Oslavy, svatby<br/>a firemní akce</h2>
+          <p class="catering__text">Připravíme občerstvení na míru pro rodinné oslavy, narozeniny, svatby, firemní večírky i jiné společenské události.</p>
+          <ul class="catering__list" role="list">
+            <li><span class="catering__check" aria-hidden="true">&#10003;</span> Teplé i studené rauty</li>
+            <li><span class="catering__check" aria-hidden="true">&#10003;</span> Obložené mísy</li>
+            <li><span class="catering__check" aria-hidden="true">&#10003;</span> Catering na klíč</li>
+            <li><span class="catering__check" aria-hidden="true">&#10003;</span> Individuální nabídka podle rozpočtu</li>
+            <li><span class="catering__check" aria-hidden="true">&#10003;</span> Dovoz a příprava občerstvení</li>
+          </ul>
+          <a href="tel:+420737056950" class="btn btn--gold btn--lg" aria-label="Zavolat a domluvit catering">&#9990; Domluvit catering</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">Galerie</span>
+          <h2 id="gallery-heading" class="section__title">Chutné momenty</h2>
+        </div>
+      </div>
+      <div class="gallery__grid" role="list" aria-label="Fotogalerie jídel a akcí">
+        <figure class="gallery__item gallery__item--wide reveal" role="listitem">
+          <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=900&auto=format&fit=crop&q=80" alt="Pizza v PIZZAKOPR" loading="lazy" decoding="async" />
+          <figcaption>Pizza</figcaption>
+        </figure>
+        <figure class="gallery__item reveal" role="listitem">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&auto=format&fit=crop&q=80" alt="Denní menu" loading="lazy" decoding="async" />
+          <figcaption>Denní menu</figcaption>
+        </figure>
+        <figure class="gallery__item reveal" role="listitem">
+          <img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=600&auto=format&fit=crop&q=80" alt="Těstoviny" loading="lazy" decoding="async" />
+          <figcaption>Těstoviny</figcaption>
+        </figure>
+        <figure class="gallery__item reveal" role="listitem">
+          <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&auto=format&fit=crop&q=80" alt="Burger" loading="lazy" decoding="async" />
+          <figcaption>Burgery</figcaption>
+        </figure>
+        <figure class="gallery__item reveal" role="listitem">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&auto=format&fit=crop&q=80" alt="Catering a rauty" loading="lazy" decoding="async" />
+          <figcaption>Catering</figcaption>
+        </figure>
+        <figure class="gallery__item gallery__item--wide reveal" role="listitem">
+          <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=900&auto=format&fit=crop&q=80" alt="Rautový stůl" loading="lazy" decoding="async" />
+          <figcaption>Rautové stoly</figcaption>
+        </figure>
+        <figure class="gallery__item reveal" role="listitem">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&auto=format&fit=crop&q=80" alt="Oslavy a události" loading="lazy" decoding="async" />
+          <figcaption>Oslavy</figcaption>
+        </figure>
+        <figure class="gallery__item reveal" role="listitem">
+          <img src="https://images.unsplash.com/photo-1551183053-bf91798d9f90?w=600&auto=format&fit=crop&q=80" alt="Restaurace PIZZAKOPR" loading="lazy" decoding="async" />
+          <figcaption>Restaurace</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CTA STRIP -->
+    <section class="cta-strip section--sm" aria-label="Výzva k objednávce">
+      <div class="container cta-strip__inner reveal">
+        <p class="cta-strip__text">Chcete objednat nebo se zeptat na catering?</p>
+        <a href="tel:+420737056950" class="btn btn--gold btn--xl pulse-ring" aria-label="Zavolat na PIZZAKOPR +420 737 056 950">
+          <span aria-hidden="true">&#9990;</span> ZAVOLEJTE NÁM
+        </a>
+        <p class="cta-strip__num">+420 737 056 950</p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">Kde nás najdete</span>
+          <h2 id="contact-heading" class="section__title">Kontakt</h2>
+        </div>
+        <div class="contact__grid">
+          <div class="contact__info reveal">
+            <div class="contact__card">
+              <h3 class="contact__name">PIZZAKOPR</h3>
+              <address class="contact__address">
+                I. Šustaly 31<br/>742 21 Kopřivnice
+              </address>
+              <ul class="contact__list" role="list">
+                <li>
+                  <span class="contact__label">Telefon</span>
+                  <a href="tel:+420737056950" class="contact__link contact__link--gold">+420 737 056 950</a>
+                </li>
+                <li>
+                  <span class="contact__label">E-mail</span>
+                  <a href="mailto:pizzakopr@seznam.cz" class="contact__link">pizzakopr@seznam.cz</a>
+                </li>
+                <li>
+                  <span class="contact__label">Web</span>
+                  <a href="https://www.pizzakopr.cz" class="contact__link" target="_blank" rel="noopener">www.pizzakopr.cz</a>
+                </li>
+              </ul>
+              <a href="tel:+420737056950" class="btn btn--gold btn--full btn--lg contact__call" aria-label="Zavolat na PIZZAKOPR">
+                &#9990; ZAVOLEJTE NÁM
+              </a>
+            </div>
+          </div>
+          <div class="contact__map reveal">
+            <div class="map-wrap" aria-label="Mapa s polohou PIZZAKOPR">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2577.5!2d18.1472!3d49.5987!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47144e7ec9b87a35%3A0x400af0f661740f0!2sI.+%C5%A0ustaly+31%2C+742+21+Kop%C5%99ivnice!5e0!3m2!1scs!2scz!4v1700000000000!5m2!1scs!2scz"
+                width="100%"
+                height="100%"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Mapa – PIZZAKOPR Kopřivnice"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <a href="#hero" class="footer__logo" aria-label="PIZZAKOPR – zpět nahoru">PIZZAKOPR</a>
+        <p class="footer__tagline">Pizza &bull; Denní menu &bull; Rozvoz jídel &bull; Catering &bull; Oslavy &bull; Svatby</p>
+        <p class="footer__copy">&copy; 2026 PIZZAKOPR. Všechna práva vyhrazena.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING CALL BUTTON (mobile) -->
+  <a href="tel:+420737056950" class="float-call" aria-label="Zavolat na PIZZAKOPR" id="float-call">
+    <span aria-hidden="true">&#9990;</span>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
